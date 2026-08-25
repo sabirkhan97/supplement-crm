@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cust_001",
+    "name": "Arjun Sharma",
+    "phone": "9876543210",
+    "supplementName": "ON Gold Standard Whey",
+    "supplementType": "Whey Protein",
+    "servings": 30,
+    "purchaseDate": "2025-07-26",
+    "notes": "First time buyer, wants lean muscle"
+  },
+  {
+    "id": "cust_002",
+    "name": "Ravi Mehta",
+    "phone": "9123456789",
+    "supplementName": "MuscleBlaze Mass Gainer XXL",
+    "supplementType": "Mass Gainer",
+    "servings": 25,
+    "purchaseDate": "2025-07-31",
+    "notes": "Hardgainer, wants to bulk up"
+  },
+  {
+    "id": "cust_003",
+    "name": "Priya Singh",
+    "phone": "9988776655",
+    "supplementName": "HealthFarm IsoPro Zero",
+    "supplementType": "Isolate Protein",
+    "servings": 30,
+    "purchaseDate": "2025-07-25",
+    "notes": "Weight loss goal"
+  }
+]
